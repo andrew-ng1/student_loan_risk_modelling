@@ -1,0 +1,14 @@
+# Core scientific libraries
+numpy
+pandas
+
+# Machine Learning
+scikit-learn
+xgboost
+
+# Deep Learning (optional, for Keras Sequential model)
+tensorflow
+
+# Visualization
+matplotlib
+seaborn
