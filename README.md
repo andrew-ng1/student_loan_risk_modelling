@@ -2,7 +2,7 @@
 
 ## 📌 Objective
 Predict high-risk student loan applicants and quantify trade-offs between **catching risky loans (recall)** and **false positives (FPR)**.  
-This project was completed during the **Certification Program in Artificial Intelligence at Columbia University** and upgrades an assignment into a portfolio-ready project with baselines, proper evaluation, explainability, and business framing.
+This project was completed during the **Certification Program in Artificial Intelligence at Columbia University** in May 2024 and upgrades an assignment into a portfolio-ready project with baselines, proper evaluation, explainability, and business framing.
 
 ---
 
